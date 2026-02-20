@@ -5,6 +5,14 @@ body {
   /* Elimina: max-width, margin: 0 auto, text-align: center */
   text-align: center; /* Esto centra tambien  la imagen  ?*/ /* Espacio interior opcional */
 }
+
+h1 {
+  text-align: left;
+}
+
+p{
+    text-align: left;
+}
 main {
   background-color: white; /* Fondo blanco */
   border-radius: 20px; /* Bordes redondeados */
@@ -24,7 +32,6 @@ main {
   background-color: #f9f4f4; /* Color de fondo suave rosado/claro */
   border-radius: 15px; /* Bordes redondeados */
   padding: 20px; /* Espacio interior */
-  margin: 20px; /* Margen superior e inferior */
 }
 
 .preparation-time h2 {
@@ -121,6 +128,39 @@ main {
 .nutrition td {
   padding: 10px 0;
   text-align: left;
-   color: #7b284f;
-   font-weight: bold;
+  color: #7b284f;
+  font-weight: bold;
+}
+
+/* Fuentes personalizadas */
+@font-face {
+  font-family: "Outfit";
+  src: url("assets/fonts/outfit/Outfit-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "YoungSerif";
+  src: url("assets/fonts/young-serif/YoungSerif-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Aplicación general (abro aqui esta seccion  por orden general)*/
+body {
+  font-family: "Outfit", sans-serif;
+}
+
+h2,
+h3 {
+  font-family: "Outfit", serif;
+  font-weight: bold;
+}
+
+h1 {
+  font-family: "YoungSerif", serif;
+  font-weight: normal;
+  font-size: 50px;    
 }
