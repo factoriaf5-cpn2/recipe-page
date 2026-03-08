@@ -1,0 +1,216 @@
+
+
+body {
+  background-color: #f3e5d8; /* Fondo beige como el de la imagen */
+  margin: 0; /* Quita márgenes por defecto */
+  padding: 20px; 
+  text-align: center; /* Esto centra tambien  la imagen  ?*/ /* Espacio interior opcional */
+}
+
+h1 {
+  text-align: left;
+}
+
+p{
+    text-align: left;
+}
+main {
+  background-color: white; /* Fondo blanco */
+  border-radius: 20px; /* Bordes redondeados */
+  max-width: 800px; /* Ancho máximo de la caja */
+  margin: 40px auto; /* Centrado horizontal con margen superior/inferior */
+  padding: 30px; /* Espacio interior */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Sombra suave (opcional) */
+}
+#omellete {
+  width: 100%; /* (hace que salga volando por los bordes)Ocupa todo el ancho del contenedor */
+  height: auto; /* Mantiene la proporción */
+  border-radius: 4%; /* Tus bordes redondeados (lo mantienes) */
+  display: block; 
+}
+
+/*la caja*/
+.preparation-time {
+  background-color: #f9f4f4; /* Color de fondo suave rosado/claro */
+  border-radius: 15px; /* Bordes redondeados */
+  padding: 20px; /* Espacio interior */
+}
+
+.preparation-time h2 {
+  color: #7b284f; /* Color morado/rosado oscuro */
+  margin-top: 0; /* Quita el margen superior por defecto */
+  margin-bottom: 15px; /* Espacio debajo del título */
+  text-align: left; /* Texto alineado a la izquierda */
+}
+
+.preparation-time ul {
+  margin: 0; /* Quita márgenes por defecto */
+  padding-left: 20px; /* Espacio para los puntos de la lista */
+}
+
+.preparation-time li {
+  margin-bottom: 8px;
+  margin-left: 10px;
+  text-align: left; /* Espacio entre elementos de la lista */
+}
+
+.preparation-time li strong {
+  font-weight: 600; /* Negrita para los textos en negrita */
+}
+
+.ingredients h2 {
+  color: #7b284f; /* Color morado/rosado oscuro */
+  margin-top: 0; /* Quita el margen superior por defecto */
+  margin-bottom: 15px; /* Espacio debajo del título */
+  text-align: left; /* Texto alineado a la izquierda */
+}
+
+.ingredients ul {
+  padding-left: 20px; /* Espacio desde el borde izquierdo hasta la viñeta */
+  margin: 20px 0; /* Margen superior e inferior de la lista */
+}
+
+.ingredients li {
+  margin-bottom: 12px; /* Espacio entre cada elemento */
+  padding-left: 10px; /* Espacio extra entre la viñeta y el texto */
+  text-align: left; /* Alineación izquierda */
+}
+
+.instructions h2 {
+  color: #7b284f; /* Color morado/rosado oscuro */
+  margin-top: 0; /* Quita el margen superior por defecto */
+  margin-bottom: 15px; /* Espacio debajo del título */
+
+  text-align: left; /* Texto alineado a la izquierda */
+}
+
+.instructions ol {
+  padding-left: 20px; /* Espacio desde el borde izquierdo hasta la viñeta */
+  margin: 20px 0; /* Margen superior e inferior de la lista */
+}
+
+.instructions li {
+  margin-bottom: 12px; /* Espacio entre cada elemento */
+  padding-left: 10px; /* Espacio extra entre la viñeta y el texto */
+  text-align: left; /* Alineación izquierda */
+}
+.nutrition h2 {
+  color: #7b284f; /* Color morado/rosado oscuro */
+  margin-top: 0; /* Quita el margen superior por defecto */
+  margin-bottom: 15px; /* Espacio debajo del título */
+
+  text-align: left; /* Texto alineado a la izquierda */
+}
+
+.nutrition p {
+  margin-top: 0; /* Quita el margen superior por defecto */
+  margin-bottom: 15px; /* Espacio debajo del título */
+
+  text-align: left; /* Texto alineado a la izquierda */
+}
+.nutrition table {
+  width: 100%; /* (esto hace que se reparta correctamente)Opcional: que ocupe todo el ancho */
+  border-collapse: collapse; /* Para que los bordes no se dupliquen */
+}
+
+.nutrition tr {
+  border-bottom: 1px solid #ccc; /* Línea gris debajo de cada fila */
+}
+
+.nutrition tr:last-child {
+  border-bottom: none; /* Quita la línea de la última fila si no la quieres */
+}
+
+/* Opcional: algo de espaciado */
+.nutrition th {
+  padding: 10px 0;
+  text-align: left;
+  font-weight: normal;
+}
+.nutrition td {
+  padding: 10px 0;
+  text-align: left;
+  color: #7b284f;
+  font-weight: bold;
+}
+
+/* Fuentes personalizadas */
+@font-face {
+  font-family: "Outfit";
+  src: url("assets/fonts/outfit/Outfit-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "YoungSerif";
+  src: url("assets/fonts/young-serif/YoungSerif-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Aplicación general (abro aqui esta seccion  por orden general)*/
+body {
+  font-family: "Outfit", sans-serif;
+}
+
+h2,
+h3 {
+  font-family: "Outfit", serif;
+  font-weight: bold;
+}
+
+h1 {
+  font-family: "YoungSerif", serif;
+  font-weight: normal;
+  font-size: 50px;    
+}
+
+/*media query, cambia las reglas que se aplican a css y*/
+@media (max-width: 600px) {
+  body {
+    background-color: white;
+    padding: 0;
+  }
+
+  main {
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    max-width: 100%; /* Elimina el límite de 800px */
+  }
+
+  figure {
+    margin: 0;        /* Elimina margen por defecto del figure */
+    padding: 0;       /* Por si acaso */
+  }
+
+  #omellete {
+    border-radius: 0; /* Quita bordes redondeados */
+    width: 100%;
+    display: block;
+  }
+
+  /* Padding solo para el contenido textual */
+  h1, p, section, footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  ul, ol, table {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .preparation-time {
+    margin-left: 20px;
+    margin-right: 20px;
+    width: auto;
+  }
+
+  hr{
+    margin: 10px;
+  }
+}
