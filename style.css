@@ -1,0 +1,223 @@
+/* ========================================
+   ПОДКЛЮЧЕНИЕ ШРИФТОВ (Fuentes)
+   ======================================== */
+
+@font-face {
+  font-family: 'Young Serif';
+  src: url('./assets/fonts/young-serif/static/YoungSerif-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+
+/* ========================================
+   ПЕРЕМЕННЫЕ CSS (Variables de CSS)
+   ======================================== */
+
+:root {
+  /* ЦВЕТА (Colores) */
+  --color-white: hsl(0, 0%, 100%);
+  --color-stone-100: hsl(30, 54%, 90%);
+  --color-stone-150: hsl(30, 18%, 87%);
+  --color-stone-600: hsl(30, 10%, 34%);
+  --color-stone-900: hsl(24, 5%, 18%);
+  --color-brown-800: hsl(14, 45%, 36%);
+  --color-rose-800: hsl(332, 51%, 32%);
+  --color-rose-50: hsl(330, 100%, 98%);
+
+  /* ШРИФТЫ (Fuentes) */
+  --font-serif: 'Young Serif', serif;
+  --font-sans: 'Outfit', sans-serif;
+}
+
+/* ========================================
+   RESET CSS
+   Это "очистка листа" перед началом работы
+   ======================================== */
+
+/* Убираем стандартные отступы со всех элементов */
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+
+/* Базовые стили для всей страницы */
+body {
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--color-stone-600);
+  font-size: 16px;
+}
+
+/* ========================================
+   ENCABEZADOS DE PAGINA
+   ======================================== */
+
+h1 {
+  font-size: 40px;
+  font-family: var(--font-serif);
+  margin: 20px 0;
+  font-weight: 600;
+  color: black;
+  line-height: 1;
+  padding-top: 10px;
+}
+
+h2 {
+  font-size: 30px;
+  font-family: var(--font-serif);
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: var(--color-brown-800);
+  margin-left: -20px;  /* left */
+}
+
+.header-text {
+padding-bottom: 30px;
+  margin: 0 40px;
+}
+
+/* ========================================
+   INFORMACION ADICIONAL
+   Время приготовления
+   ======================================== */
+
+aside {
+    background-color: var(--color-rose-50);
+    padding: 20px;
+    margin: 0 40px;
+    border-radius: 8px;
+}
+
+aside h3 {
+  font-size: 20px;
+  font-family: var(--font-sans);
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--color-rose-800);
+}
+
+aside ul li::marker {
+  color: var(--color-rose-800);
+  font-size: 12px; 
+}
+
+aside ul {
+  padding-left: 20px;  /* или больше, сколько нужно */
+}
+
+/* ========================================
+   Configuracion de listas
+   ======================================== */
+ul li, ol li {
+  padding-left: 12px;  /* расстояние текста от булета ДЛЯ ВСЕХ СПИСКОВ */
+  margin-bottom: 8px;
+}
+
+ul li::marker {
+  color: var(--color-brown-800);
+  font-size: 12px; 
+}
+
+ol li::marker {
+  color: var(--color-brown-800);
+  font-weight: 600;
+  font-size: 14px; 
+}
+
+/* жирный теперь полужирный */
+
+  strong {
+  font-weight: 600;
+} 
+
+/* ========================================
+   INGREDIENTES, INSTRUCCIONES Y NUTRICION
+   ======================================== */
+.ingredients, .instructions {
+  padding: 20px;
+  margin: 0 40px;
+  border-bottom: 1px solid var(--color-stone-150);
+}
+
+.nutrition {
+  margin: 20px 40px;
+}
+.nutrition h2 {
+  padding-left: 20px;
+}
+.nutrition p {
+  padding-bottom: 20px;
+}
+/* ========================================
+   Tabla Nutricional
+   ======================================== */
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+tr {
+    border-bottom: 1px solid var(--color-stone-150);
+    text-align: left;
+}
+
+th {
+    font-weight: 400;
+    padding: 10px 0 10px 40px;
+}
+
+td {
+    font-weight: 700;
+    color: var(--color-brown-800);
+}
+
+tr:last-child {
+  border-bottom: none;
+}
+
+img {
+  width: 100%;
+}
+
+/* ========================================
+   MEDIA QUERIES - DESKTOP
+   ======================================== */
+
+@media (min-width: 768px) {
+  html {
+    background-color: var(--color-stone-100);  /* фон вокруг */
+  }
+
+  body {
+    background-color: var(--color-white);      /* белый прямоугольник */
+    max-width: 50%;            /* ограниченная ширина */
+    margin: 60px auto;                             /* центрируем */
+    border-radius: 20px;                        /* закругленные углы */
+  }
+
+  img {
+    width: calc(100% - 80px);  /* 100% минус 40px слева и 40px справа */
+    margin: 40px 40px 0 40px;
+    border-radius: 10px;
+  }
+}
